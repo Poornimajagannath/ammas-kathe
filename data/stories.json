@@ -1,0 +1,23 @@
+{
+  "timezone": "America/Los_Angeles",
+  "weekStartsOn": "sunday",
+  "stories": [
+    {
+      "id": "thirsty-crow",
+      "order": 1,
+      "title": "The Thirsty Crow",
+      "intro": {
+        "image": "img/crow-intro.webp",
+        "audio": "audio/crow-intro.m4a"
+      },
+      "ending": {
+        "image": "img/crow-drinking.webp",
+        "audio": "audio/crow-ending.m4a"
+      },
+      "experiment": {
+        "image": "img/crow-experiment.webp",
+        "audio": "audio/crow-experiment.m4a"
+      }
+    }
+  ]
+}
