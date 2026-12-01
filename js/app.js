@@ -12,6 +12,30 @@ const PEBBLES = [
 const POT = { x: 0.58, y: 0.47 };
 const MOUTH = { x: 0.58, y: 0.39 };
 
+function crowPlay() {
+  return {
+    items: PEBBLES.map((pebble) => ({ ...pebble, label: 'Drop a pebble' })),
+    target: MOUTH,
+    pot: POT,
+  };
+}
+
+function storyPlay(item) {
+  if (!item || item.id === 'thirsty-crow' || !item.play) return crowPlay();
+  return {
+    items: item.play.items.map((pebble) => ({
+      x: pebble.x,
+      y: pebble.y,
+      color: pebble.color,
+      label: item.play.label,
+    })),
+    target: item.play.target,
+    pot: null,
+  };
+}
+
+let activePlay = crowPlay();
+
 const app = document.querySelector('#app');
 const stage = document.querySelector('#stage');
 const picIntro = document.querySelector('#pic-intro');
@@ -76,14 +100,15 @@ function pointInStage(nx, ny) {
 }
 
 function placeHotspots() {
-  PEBBLES.forEach((pebble, index) => {
+  activePlay.items.forEach((pebble, index) => {
     const spot = pointInStage(pebble.x, pebble.y);
     const button = stones[index];
     if (!button) return;
     button.style.left = `${spot.x}px`;
     button.style.top = `${spot.y}px`;
   });
-  const potSpot = pointInStage(POT.x, POT.y);
+  if (!activePlay.pot) return;
+  const potSpot = pointInStage(activePlay.pot.x, activePlay.pot.y);
   pot.style.left = `${potSpot.x}px`;
   pot.style.top = `${potSpot.y}px`;
 }
@@ -91,11 +116,12 @@ function placeHotspots() {
 function buildPebbles() {
   hotspots.querySelectorAll('.pebble').forEach((node) => node.remove());
   stones.length = 0;
-  PEBBLES.forEach((pebble, index) => {
+  pot.hidden = !activePlay.pot;
+  activePlay.items.forEach((pebble, index) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'pebble';
-    button.setAttribute('aria-label', 'Drop a pebble');
+    button.setAttribute('aria-label', pebble.label);
     button.dataset.index = String(index);
     button.addEventListener('pointerdown', (event) => {
       event.stopPropagation();
@@ -165,10 +191,11 @@ function dropPebble(index, button) {
   if (screen !== 'pebbles' || button.hidden) return;
   sound.unlock();
   button.hidden = true;
-  const from = pointInStage(PEBBLES[index].x, PEBBLES[index].y);
-  const to = pointInStage(MOUTH.x, MOUTH.y);
+  const item = activePlay.items[index];
+  const from = pointInStage(item.x, item.y);
+  const to = pointInStage(activePlay.target.x, activePlay.target.y);
   sound.plop(index);
-  flyStone(from, to, PEBBLES[index].color, () => {
+  flyStone(from, to, item.color, () => {
     splash(to);
     dropped += 1;
     if (dropped >= 3) beginEnding();
@@ -281,6 +308,11 @@ function showStory(next, info) {
   weekInfo = info;
   app.dataset.storyId = next.id;
   app.dataset.weekStart = info.weekStart;
+  activePlay = storyPlay(next);
+  buildPebbles();
+  picIntro.alt = next.intro.en || '';
+  picDrink.alt = next.ending.en || '';
+  picTry.alt = next.experiment.en || '';
   picIntro.src = next.intro.image;
   setScreen('home');
 }
@@ -355,9 +387,9 @@ function renderWords() {
 
 function clipsFor(item) {
   return [
-    { label: 'Intro', src: item.intro.audio },
-    { label: 'Ending', src: item.ending.audio },
-    { label: 'Try it together', src: item.experiment.audio },
+    { label: 'Intro', src: item.intro.audio, kn: item.intro.kn, en: item.intro.en },
+    { label: 'Ending', src: item.ending.audio, kn: item.ending.kn, en: item.ending.en },
+    { label: 'Try it together', src: item.experiment.audio, kn: item.experiment.kn, en: item.experiment.en },
   ];
 }
 
@@ -396,10 +428,18 @@ function renderClips() {
       const file = document.createElement('p');
       file.className = 'text-16';
       file.textContent = clip.src;
+      const kn = document.createElement('p');
+      kn.className = 'text-20';
+      kn.lang = 'kn';
+      kn.textContent = clip.kn || '';
+      const en = document.createElement('p');
+      en.className = 'text-20';
+      en.lang = 'en';
+      en.textContent = clip.en || '';
       const status = document.createElement('p');
       status.className = 'text-16';
       status.textContent = 'Checking…';
-      row.append(name, file, status);
+      row.append(name, file, kn, en, status);
       clipList.append(row);
       void fileIsThere(clip.src).then((ready) => {
         if (token !== parentToken) return;
