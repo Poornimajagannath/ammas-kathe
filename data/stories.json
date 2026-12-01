@@ -8,15 +8,373 @@
       "title": "The Thirsty Crow",
       "intro": {
         "image": "img/crow-intro.webp",
-        "audio": "audio/crow-intro.m4a"
+        "audio": "audio/crow-intro.m4a",
+        "kn": "ಒಂದು ಕಾಗೆಗೆ ತುಂಬಾ ಬಾಯಾರಿಕೆ ಆಯಿತು. ಮಡಕೆಯಲ್ಲಿ ನೀರು ಇತ್ತು, ಆದರೆ ಅದು ತುಂಬಾ ಕೆಳಗೆ ಇತ್ತು.",
+        "en": "A crow was very thirsty. Water sat in the pot, but it was too low to drink."
       },
       "ending": {
         "image": "img/crow-drinking.webp",
-        "audio": "audio/crow-ending.m4a"
+        "audio": "audio/crow-ending.m4a",
+        "kn": "ಕಾಗೆ ಮಡಕೆಗೆ ಕಲ್ಲುಗಳನ್ನು ಹಾಕಿತು. ನೀರು ಮೇಲಕ್ಕೆ ಬಂತು. ಕಾಗೆ ಕುಡಿಯಿತು.",
+        "en": "The crow dropped pebbles into the pot. The water rose. The crow drank."
       },
       "experiment": {
         "image": "img/crow-experiment.webp",
-        "audio": "audio/crow-experiment.m4a"
+        "audio": "audio/crow-experiment.m4a",
+        "kn": "ಗ್ಲಾಸಿನಲ್ಲಿ ಸ್ವಲ್ಪ ನೀರು ಹಾಕಿ. ಒಂದು ಕಲ್ಲು ಬಿಡಿ. ನೀರು ಮೇಲೆ ಬರುತ್ತೆ, ನೋಡಿ.",
+        "en": "Put a little water in a glass. Drop in a pebble. Watch the water rise."
+      }
+    },
+    {
+      "id": "punyakoti",
+      "order": 2,
+      "title": "Punyakoti",
+      "intro": {
+        "image": "img/punyakoti-intro.webp",
+        "audio": "audio/punyakoti-intro.m4a",
+        "kn": "ಪುಣ್ಯಕೋಟಿ ಎಂಬ ಹಸು ತನ್ನ ಚಿಕ್ಕ ಕರುವನ್ನು ತುಂಬಾ ಪ್ರೀತಿಸುತ್ತಿದ್ದಳು. ಹುಲ್ಲು ತಿನ್ನಲು ಅವಳು ಹೊಲಕ್ಕೆ ಹೋದಳು.",
+        "en": "Punyakoti the cow loved her little calf. She went to the meadow to eat grass."
+      },
+      "ending": {
+        "image": "img/punyakoti-ending.webp",
+        "audio": "audio/punyakoti-ending.m4a",
+        "kn": "ಪುಣ್ಯಕೋಟಿ ನಿಜ ಹೇಳಿದಳು, ಮತ್ತೆ ಹಿಂದಿರುಗಿದಳು. ಹುಲಿ ನಕ್ಕಿತು. ಅವಳು ಕರುವನ್ನು ಮುದ್ದಿಸಿದಳು.",
+        "en": "Punyakoti told the truth and came back. The tiger smiled. She nuzzled her calf."
+      },
+      "experiment": {
+        "image": "img/punyakoti-experiment.webp",
+        "audio": "audio/punyakoti-experiment.m4a",
+        "kn": "ತೋಟದ ಗಿಡಕ್ಕೆ ಒಂದು ಲೋಟ ನೀರು ಹಾಕಿ. ಗಿಡವೂ ನೀರು ಕುಡಿಯುತ್ತೆ.",
+        "en": "Pour a cup of water on a garden plant. The plant drinks too."
+      },
+      "play": {
+        "label": "Tap the grass",
+        "items": [
+          { "x": 0.30, "y": 0.78, "color": "#6ea84a" },
+          { "x": 0.50, "y": 0.70, "color": "#7db84a" },
+          { "x": 0.70, "y": 0.80, "color": "#5c9a3e" }
+        ],
+        "target": { "x": 0.42, "y": 0.46 }
+      }
+    },
+    {
+      "id": "monkey-crocodile",
+      "order": 3,
+      "title": "The Monkey and the Crocodile",
+      "intro": {
+        "image": "img/monkey-intro.webp",
+        "audio": "audio/monkey-crocodile-intro.m4a",
+        "kn": "ನದಿ ಬಳಿ ಒಂದು ದೊಡ್ಡ ಮರ ಇತ್ತು. ಮರದ ಮೇಲೆ ಕೋತಿ ಹಣ್ಣು ತಿಂದು ಹಾಡುತ್ತಿತ್ತು.",
+        "en": "A big tree stood by the river. Up in the tree, a monkey ate fruit and sang."
+      },
+      "ending": {
+        "image": "img/monkey-ending.webp",
+        "audio": "audio/monkey-crocodile-ending.m4a",
+        "kn": "ಮೊಸಳೆ ಕೋತಿಯನ್ನು ಮರದ ಬಳಿ ಕರೆತಂದಿತು. ಕೋತಿ ಮೇಲಕ್ಕೆ ಹತ್ತಿ ನಕ್ಕಿತು. ಇಬ್ಬರೂ ಹಣ್ಣು ಹಂಚಿಕೊಂಡರು.",
+        "en": "The crocodile brought the monkey back to the tree. The monkey climbed up and laughed. They shared the fruit."
+      },
+      "experiment": {
+        "image": "img/monkey-experiment.webp",
+        "audio": "audio/monkey-crocodile-experiment.m4a",
+        "kn": "ಬಟ್ಟಲಿನ ನೀರಿನಲ್ಲಿ ಬಾಳೆಹಣ್ಣಿನ ತುಂಡು ಹಾಕಿ. ಹಣ್ಣು ತೇಲುತ್ತೆ, ನೋಡಿ.",
+        "en": "Put a piece of banana in a bowl of water. Watch the fruit float."
+      },
+      "play": {
+        "label": "Tap the fruit",
+        "items": [
+          { "x": 0.28, "y": 0.48, "color": "#3a2468" },
+          { "x": 0.50, "y": 0.54, "color": "#4a2d78" },
+          { "x": 0.74, "y": 0.50, "color": "#2e1c58" }
+        ],
+        "target": { "x": 0.48, "y": 0.28 }
+      }
+    },
+    {
+      "id": "lion-mouse",
+      "order": 4,
+      "title": "The Lion and the Mouse",
+      "intro": {
+        "image": "img/lion-intro.webp",
+        "audio": "audio/lion-mouse-intro.m4a",
+        "kn": "ದೊಡ್ಡ ಸಿಂಹ ಚೆನ್ನಾಗಿ ಮಲಗಿತ್ತು. ಚಿಕ್ಕ ಇಲಿ ಅದರ ಪಂಜದ ಬಳಿ ಓಡಾಡಿತು.",
+        "en": "A big lion was fast asleep. A little mouse scampered by his paw."
+      },
+      "ending": {
+        "image": "img/lion-ending.webp",
+        "audio": "audio/lion-mouse-ending.m4a",
+        "kn": "ಮೃದುವಾದ ಹಗ್ಗ ಸಿಂಹವನ್ನು ಕಟ್ಟಿತ್ತು. ಚಿಕ್ಕ ಇಲಿ ಅದನ್ನು ಬಿಚ್ಚಿತು. ಸಿಂಹ ನಕ್ಕಿತು.",
+        "en": "A soft rope was tied around the lion. The little mouse pulled it loose. The lion smiled."
+      },
+      "experiment": {
+        "image": "img/lion-experiment.webp",
+        "audio": "audio/lion-mouse-experiment.m4a",
+        "kn": "ಒಂದು ಬಟ್ಟೆಗೆ ಸಡಿಲವಾದ ಗಂಟು ಹಾಕಿ. ಮಗು ಅದನ್ನು ಎಳೆದು ಬಿಚ್ಚಲಿ.",
+        "en": "Tie a loose knot in a cloth. Let her pull it open."
+      },
+      "play": {
+        "label": "Tap the rope",
+        "items": [
+          { "x": 0.30, "y": 0.78, "color": "#e4d3b0" },
+          { "x": 0.50, "y": 0.80, "color": "#d9c6a2" },
+          { "x": 0.72, "y": 0.70, "color": "#efe2c4" }
+        ],
+        "target": { "x": 0.74, "y": 0.58 }
+      }
+    },
+    {
+      "id": "hare-tortoise",
+      "order": 5,
+      "title": "The Hare and the Tortoise",
+      "intro": {
+        "image": "img/hare-intro.webp",
+        "audio": "audio/hare-tortoise-intro.m4a",
+        "kn": "ಮೊಲ ಹೇಳಿತು, ನಾನು ವೇಗವಾಗಿ ಓಡುತ್ತೇನೆ. ಆಮೆ ಹೇಳಿತು, ನಾನು ನಿಧಾನವಾಗಿ ನಡೆಯುತ್ತೇನೆ.",
+        "en": "The hare said, I will run fast. The tortoise said, I will walk slowly."
+      },
+      "ending": {
+        "image": "img/hare-ending.webp",
+        "audio": "audio/hare-tortoise-ending.m4a",
+        "kn": "ಮೊಲ ಮರದ ಕೆಳಗೆ ಮಲಗಿತು. ಆಮೆ ಮೆಲ್ಲಗೆ ನಡೆಯಿತು. ಆಮೆ ಮೊದಲು ಬಂತು. ಮೊಲ ಎಚ್ಚತ್ತು ನಕ್ಕಿತು.",
+        "en": "The hare slept under a tree. The tortoise kept walking and arrived first. The hare woke up smiling."
+      },
+      "experiment": {
+        "image": "img/hare-experiment.webp",
+        "audio": "audio/hare-tortoise-experiment.m4a",
+        "kn": "ಒಂದು ಕಿತ್ತಳೆಯನ್ನು ನೆಲದ ಮೇಲೆ ನಿಧಾನವಾಗಿ ಉರುಳಿಸಿ. ಅಡುಗೆಮನೆಯ ಒಂದು ಕೊನೆಯಿಂದ ಇನ್ನೊಂದು ಕೊನೆಗೆ.",
+        "en": "Roll an orange slowly across the kitchen floor, from one end to the other."
+      },
+      "play": {
+        "label": "Tap the flower",
+        "items": [
+          { "x": 0.22, "y": 0.78, "color": "#e3782e" },
+          { "x": 0.36, "y": 0.84, "color": "#e07098" },
+          { "x": 0.78, "y": 0.78, "color": "#e2b132" }
+        ],
+        "target": { "x": 0.70, "y": 0.36 }
+      }
+    },
+    {
+      "id": "tenali-crows",
+      "order": 6,
+      "title": "Tenali Raman and the Crows",
+      "intro": {
+        "image": "img/tenali-intro.webp",
+        "audio": "audio/tenali-crows-intro.m4a",
+        "kn": "ರಾಜನು ತೆನಾಲಿ ರಾಮನನ್ನು ಕೇಳಿದನು, ಊರಲ್ಲಿ ಎಷ್ಟು ಕಾಗೆ ಇವೆ? ತೆನಾಲಿ ರಾಮ ನಕ್ಕನು.",
+        "en": "The king asked Tenali Raman how many crows lived in the town. Tenali Raman smiled."
+      },
+      "ending": {
+        "image": "img/tenali-ending.webp",
+        "audio": "audio/tenali-crows-ending.m4a",
+        "kn": "ತೆನಾಲಿ ರಾಮ ಹೇಳಿದನು, ಕಾಗೆಗಳು ಸಂಬಂಧಿಕರ ಮನೆಗೆ ಹೋಗುತ್ತವೆ, ಇನ್ನೂ ಕಾಗೆಗಳು ಅವರನ್ನು ನೋಡಲು ಬರುತ್ತವೆ. ರಾಜನು ಗಟ್ಟಿಯಾಗಿ ನಕ್ಕನು.",
+        "en": "Tenali Raman said the crows go to visit their relatives, and other crows come to see them. The king laughed."
+      },
+      "experiment": {
+        "image": "img/tenali-experiment.webp",
+        "audio": "audio/tenali-crows-experiment.m4a",
+        "kn": "ಒಂದು ತಟ್ಟೆಯಲ್ಲಿ ಒಂದು ಚಮಚ ಅಕ್ಕಿ ಹಾಕಿ. ಅದನ್ನು ಕಿಟಕಿ ಬಳಿ ಇಡಿ. ಹಕ್ಕಿ ಬರುತ್ತೆಯೇ ನೋಡಿ.",
+        "en": "Put a spoon of rice on a plate. Set it by the window. Watch for a bird."
+      },
+      "play": {
+        "label": "Tap the crow",
+        "items": [
+          { "x": 0.24, "y": 0.78, "color": "#2a2a2a" },
+          { "x": 0.50, "y": 0.82, "color": "#1c1c1c" },
+          { "x": 0.76, "y": 0.76, "color": "#333333" }
+        ],
+        "target": { "x": 0.50, "y": 0.22 }
+      }
+    },
+    {
+      "id": "ganesha-moon",
+      "order": 7,
+      "title": "Ganesha and the Moon",
+      "intro": {
+        "image": "img/ganesha-intro.webp",
+        "audio": "audio/ganesha-moon-intro.m4a",
+        "kn": "ಗಣೇಶನು ಒಂದು ಮೋದಕ ತಿಂದು ತನ್ನ ಇಲಿಯ ಮೇಲೆ ಕುಳಿತನು. ಆಕಾಶದ ಚಂದ್ರನು ನೋಡಿ ನಕ್ಕನು.",
+        "en": "Ganesha ate a modak and sat with his little mouse. The moon looked down and giggled."
+      },
+      "ending": {
+        "image": "img/ganesha-ending.webp",
+        "audio": "audio/ganesha-moon-ending.m4a",
+        "kn": "ಗಣೇಶನು ಸ್ವಲ್ಪ ನಾಚಿಕೊಂಡನು. ಚಂದ್ರನು ಕ್ಷಮೆ ಕೇಳಿದನು. ಇಬ್ಬರೂ ಒಂದು ಮೋದಕ ಹಂಚಿಕೊಂಡರು.",
+        "en": "Ganesha felt a little shy. The moon said sorry. They shared one modak."
+      },
+      "experiment": {
+        "image": "img/ganesha-experiment.webp",
+        "audio": "audio/ganesha-moon-experiment.m4a",
+        "kn": "ಸ್ವಲ್ಪ ಹಿಟ್ಟನ್ನು ದುಂಡು ಉಂಡೆ ಮಾಡಿ. ಅದನ್ನು ಚಂದ್ರನಂತೆ ಉರುಳಿಸಿ.",
+        "en": "Make a little ball of dough. Roll it round like the moon."
+      },
+      "play": {
+        "label": "Tap the sweet",
+        "items": [
+          { "x": 0.30, "y": 0.80, "color": "#e0a020" },
+          { "x": 0.48, "y": 0.86, "color": "#d4922a" },
+          { "x": 0.66, "y": 0.82, "color": "#e8b04a" }
+        ],
+        "target": { "x": 0.55, "y": 0.52 }
+      }
+    },
+    {
+      "id": "capseller",
+      "order": 8,
+      "title": "The Capseller and the Monkeys",
+      "intro": {
+        "image": "img/caps-intro.webp",
+        "audio": "audio/capseller-intro.m4a",
+        "kn": "ಟೋಪಿಗಾರನು ಮರದ ಕೆಳಗೆ ಮಲಗಿದನು. ಕೋತಿಗಳು ಅವನ ಟೋಪಿಗಳನ್ನು ಎತ್ತಿಕೊಂಡವು.",
+        "en": "The capseller fell asleep under a tree. The monkeys picked up his caps."
+      },
+      "ending": {
+        "image": "img/caps-ending.webp",
+        "audio": "audio/capseller-ending.m4a",
+        "kn": "ಅವನು ತನ್ನ ಟೋಪಿಯನ್ನು ಕೆಳಗೆ ಇಟ್ಟನು. ಕೋತಿಗಳೂ ತಮ್ಮ ಟೋಪಿಗಳನ್ನು ಕೆಳಗೆ ಇಟ್ಟವು. ಟೋಪಿಗಳೆಲ್ಲ ಅವನ ಬಳಿ ಬಂದವು.",
+        "en": "He set his own cap down. The monkeys set their caps down too. All the caps came back to him."
+      },
+      "experiment": {
+        "image": "img/caps-experiment.webp",
+        "audio": "audio/capseller-experiment.m4a",
+        "kn": "ಮೃದುವಾದ ಬಟ್ಟೆಯನ್ನು ತಲೆಯ ಮೇಲೆ ಇಡಿ. ಅದನ್ನು ಮೇಜಿನ ಮೇಲೆ ಬಿಡಿ. ಮತ್ತೆ ಎತ್ತಿಕೊಳ್ಳಿ.",
+        "en": "Put a soft cloth on her head. Drop it on the table. Pick it up again."
+      },
+      "play": {
+        "label": "Tap the cap",
+        "items": [
+          { "x": 0.26, "y": 0.74, "color": "#d23b3b" },
+          { "x": 0.50, "y": 0.72, "color": "#e2c23a" },
+          { "x": 0.74, "y": 0.74, "color": "#2f9a4a" }
+        ],
+        "target": { "x": 0.22, "y": 0.48 }
+      }
+    },
+    {
+      "id": "blue-jackal",
+      "order": 9,
+      "title": "The Blue Jackal",
+      "intro": {
+        "image": "img/jackal-intro.webp",
+        "audio": "audio/blue-jackal-intro.m4a",
+        "kn": "ಒಂದು ನರಿ ನೀಲಿ ಬಣ್ಣದ ದೊಡ್ಡ ಪಾತ್ರೆಯೊಳಗೆ ಬಿದ್ದಿತು. ಹೊರಗೆ ಬಂದಾಗ ಅದು ಇಡೀ ನೀಲಿಯಾಗಿತ್ತು.",
+        "en": "A jackal fell into a big pot of blue dye. When he climbed out, he was blue all over."
+      },
+      "ending": {
+        "image": "img/jackal-ending.webp",
+        "audio": "audio/blue-jackal-ending.m4a",
+        "kn": "ಮಳೆ ಬಂತು. ನೀಲಿ ಬಣ್ಣ ತೊಳೆದು ಹೋಯಿತು. ಸ್ನೇಹಿತರು ಅದನ್ನು ಗುರುತಿಸಿ ಹತ್ತಿರ ಬಂದರು.",
+        "en": "Rain came. The blue washed away. His friends knew him and came close."
+      },
+      "experiment": {
+        "image": "img/jackal-experiment.webp",
+        "audio": "audio/blue-jackal-experiment.m4a",
+        "kn": "ಒಂದು ಬಟ್ಟಲದಲ್ಲಿ ಅರಿಶಿನ ನೀರು ಮಾಡಿ. ಬಿಳಿ ಕಾಗದದ ತುಂಡನ್ನು ಅದರಲ್ಲಿ ಅದ್ದಿ. ಬಣ್ಣ ಬದಲಾದದ್ದು ನೋಡಿ.",
+        "en": "Stir turmeric into a bowl of water. Dip a bit of white paper. Watch the color change."
+      },
+      "play": {
+        "label": "Tap the pot",
+        "items": [
+          { "x": 0.24, "y": 0.82, "color": "#c46a3a" },
+          { "x": 0.50, "y": 0.84, "color": "#b85e32" },
+          { "x": 0.76, "y": 0.82, "color": "#d07848" }
+        ],
+        "target": { "x": 0.50, "y": 0.40 }
+      }
+    },
+    {
+      "id": "ant-dove",
+      "order": 10,
+      "title": "The Ant and the Dove",
+      "intro": {
+        "image": "img/ant-intro.webp",
+        "audio": "audio/ant-dove-intro.m4a",
+        "kn": "ಚಿಕ್ಕ ಇರುವೆ ನೀರಿನ ಅಂಚಿನಲ್ಲಿ ಜಾರಿತು. ಮರದ ಮೇಲಿದ್ದ ಪಾರಿವಾಳ ಅದನ್ನು ನೋಡಿತು.",
+        "en": "A little ant slipped at the water's edge. A dove up in the tree saw her."
+      },
+      "ending": {
+        "image": "img/ant-ending.webp",
+        "audio": "audio/ant-dove-ending.m4a",
+        "kn": "ಪಾರಿವಾಳ ಒಂದು ಎಲೆಯನ್ನು ಕೆಳಗೆ ಬಿಟ್ಟಿತು. ಇರುವೆ ಆ ಎಲೆಯ ಮೇಲೆ ಕುಳಿತು ದಡ ಸೇರಿತು.",
+        "en": "The dove dropped a leaf. The ant rode the leaf to the bank."
+      },
+      "experiment": {
+        "image": "img/ant-experiment.webp",
+        "audio": "audio/ant-dove-experiment.m4a",
+        "kn": "ಒಂದು ಬಟ್ಟಲ ನೀರಿನಲ್ಲಿ ಒಂದು ಎಲೆ ತೇಲಿಸಿ. ಎಲೆಯ ಮೇಲೆ ಚಿಕ್ಕ ಬ್ರೆಡ್ ತುಂಡನ್ನು ಇಡಿ.",
+        "en": "Float a leaf in a bowl of water. Set a tiny piece of bread on the leaf."
+      },
+      "play": {
+        "label": "Tap the leaf",
+        "items": [
+          { "x": 0.24, "y": 0.90, "color": "#3d8f45" },
+          { "x": 0.52, "y": 0.92, "color": "#4ea056" },
+          { "x": 0.78, "y": 0.88, "color": "#2f7a38" }
+        ],
+        "target": { "x": 0.62, "y": 0.55 }
+      }
+    },
+    {
+      "id": "elephant-banana",
+      "order": 11,
+      "title": "The Elephant and the Banana",
+      "intro": {
+        "image": "img/elephant-intro.webp",
+        "audio": "audio/elephant-banana-intro.m4a",
+        "kn": "ಆನೆ ಪ್ರತಿದಿನ ದರ್ಜಿಯ ಅಂಗಡಿಗೆ ಬರುತ್ತಿತ್ತು. ದರ್ಜಿ ಅದಕ್ಕೆ ಒಂದು ಬಾಳೆಹಣ್ಣು ಕೊಡುತ್ತಿದ್ದನು.",
+        "en": "Every day an elephant came to the tailor's shop. The tailor gave him a banana."
+      },
+      "ending": {
+        "image": "img/elephant-ending.webp",
+        "audio": "audio/elephant-banana-ending.m4a",
+        "kn": "ಒಂದು ದಿನ ಬಾಳೆಹಣ್ಣು ಇರಲಿಲ್ಲ. ಆನೆ ತಮಾಷೆಗೆ ಸ್ವಲ್ಪ ನೀರು ಚಿಮುಕಿಸಿತು. ಇಬ್ಬರೂ ನಕ್ಕರು, ಹಣ್ಣು ಹಂಚಿಕೊಂಡರು.",
+        "en": "One day the bananas were gone. The elephant sprayed a little water, just for fun. They laughed and shared a banana."
+      },
+      "experiment": {
+        "image": "img/elephant-experiment.webp",
+        "audio": "audio/elephant-banana-experiment.m4a",
+        "kn": "ಒಂದು ಲೋಟದಿಂದ ಬಟ್ಟಲಿಗೆ ನೀರು ಸುರಿಯಿರಿ. ಬಳಿಕ ಬಾಳೆಹಣ್ಣಿನ ತುಂಡನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+        "en": "Pour water from a cup into a bowl. Then share a piece of banana."
+      },
+      "play": {
+        "label": "Tap the banana",
+        "items": [
+          { "x": 0.24, "y": 0.86, "color": "#f0c43a" },
+          { "x": 0.50, "y": 0.88, "color": "#e6b42e" },
+          { "x": 0.76, "y": 0.86, "color": "#f6d25a" }
+        ],
+        "target": { "x": 0.32, "y": 0.52 }
+      }
+    },
+    {
+      "id": "krishna-butter",
+      "order": 12,
+      "title": "Krishna and the Butter",
+      "intro": {
+        "image": "img/krishna-intro.webp",
+        "audio": "audio/krishna-butter-intro.m4a",
+        "kn": "ಚಿಕ್ಕ ಕೃಷ್ಣನಿಗೆ ಬೆಣ್ಣೆ ತುಂಬಾ ಇಷ್ಟ. ಬೆಣ್ಣೆ ಮಡಕೆ ಅವನ ಕೈಗೆ ಸಿಗದಷ್ಟು ಮೇಲೆ ಇತ್ತು.",
+        "en": "Little Krishna loved butter. The butter pot was up too high for his hands."
+      },
+      "ending": {
+        "image": "img/krishna-ending.webp",
+        "audio": "audio/krishna-butter-ending.m4a",
+        "kn": "ಸ್ನೇಹಿತರ ಜೊತೆ ಅವನು ಮಡಕೆಯನ್ನು ಮುಟ್ಟಿದನು. ಬೆಣ್ಣೆ ತಿಂದನು. ಯಶೋದೆ ನಕ್ಕು ಅವನನ್ನು ಅಪ್ಪಿಕೊಂಡಳು.",
+        "en": "With his friends, he reached the pot and tasted the butter. Yashoda laughed and hugged him."
+      },
+      "experiment": {
+        "image": "img/krishna-experiment.webp",
+        "audio": "audio/krishna-butter-experiment.m4a",
+        "kn": "ಚಿಕ್ಕ ರೊಟ್ಟಿಯ ಮೇಲೆ ಸ್ವಲ್ಪ ಬೆಣ್ಣೆ ಹಚ್ಚಿ. ಒಟ್ಟಿಗೆ ತಿನ್ನಿರಿ.",
+        "en": "Spread a little butter on a small piece of bread. Eat it together."
+      },
+      "play": {
+        "label": "Tap the butter",
+        "items": [
+          { "x": 0.28, "y": 0.84, "color": "#f2d35a" },
+          { "x": 0.50, "y": 0.86, "color": "#e8c44a" },
+          { "x": 0.74, "y": 0.84, "color": "#f6dc78" }
+        ],
+        "target": { "x": 0.52, "y": 0.42 }
       }
     }
   ]

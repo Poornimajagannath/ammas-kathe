@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, statSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { losAngelesISO, resolveISO, storyIndex, weekStartSunday } from '../js/week.js';
 
@@ -86,6 +86,31 @@ test('the home picture follows the Los Angeles week', async ({ page }) => {
   expect(await page.locator('#app').getAttribute('data-story-id')).not.toBe(sunday);
 });
 
+test('every story has three pictures, three clips, an experiment, and stays under 400 KB', () => {
+  const data = JSON.parse(readFileSync('data/stories.json', 'utf8'));
+  expect(data.weekStartsOn).toBe('sunday');
+  expect(data.stories).toHaveLength(12);
+  const seen = new Set();
+  for (const story of data.stories) {
+    const beats = [story.intro, story.ending, story.experiment];
+    expect(beats).toHaveLength(3);
+    let bytes = Buffer.byteLength(JSON.stringify(story));
+    for (const beat of beats) {
+      expect(beat.image).toMatch(/^img\/.+\.webp$/);
+      expect(beat.audio).toMatch(/^audio\/.+\.m4a$/);
+      expect(beat.kn).toMatch(/[\u0C80-\u0CFF]/);
+      expect(beat.en.trim().length).toBeGreaterThan(8);
+      expect(seen.has(beat.audio)).toBe(false);
+      expect(seen.has(beat.image)).toBe(false);
+      seen.add(beat.audio);
+      seen.add(beat.image);
+      bytes += statSync(beat.image).size;
+    }
+    expect(bytes).toBeLessThan(400 * 1024);
+  }
+  expect(seen.size).toBe(72);
+});
+
 for (const viewport of viewports) {
   test.describe(`${viewport.name}px`, () => {
     test.use({ viewport: { width: viewport.width, height: viewport.height } });
@@ -93,7 +118,7 @@ for (const viewport of viewports) {
     test('home shows only the painting', async ({ page }) => {
       const seen = [];
       page.on('request', (request) => seen.push(request.url()));
-      await page.goto('/');
+      await page.goto('/?on=2026-02-08');
       await expect(page.locator('#pic-intro')).toBeVisible();
       await page.waitForLoadState('networkidle');
       const storyFiles = seen.filter((url) => /crow-drinking|crow-experiment|\/audio\//.test(url));
@@ -113,7 +138,7 @@ for (const viewport of viewports) {
 
     test('pebbles drop into the pot and the pot only wobbles', async ({ page }) => {
       await installSpies(page);
-      await page.goto('/');
+      await page.goto('/?on=2026-02-08');
       await openStory(page);
       const pebbles = page.getByRole('button', { name: 'Drop a pebble' });
       await expect(pebbles).toHaveCount(3);
@@ -158,7 +183,7 @@ for (const viewport of viewports) {
     test('the last page stays quiet', async ({ page }) => {
       test.setTimeout(40000);
       await installSpies(page);
-      await page.goto('/');
+      await page.goto('/?on=2026-02-08');
       await openStory(page);
       for (let i = 0; i < 3; i += 1) {
         await page.getByRole('button', { name: 'Drop a pebble' }).first().click();
@@ -176,7 +201,7 @@ for (const viewport of viewports) {
     });
 
     test('parent corner needs a hold and saves a word', async ({ page }) => {
-      await page.goto('/');
+      await page.goto('/?on=2026-02-08');
       await expect(page.locator('#pic-intro')).toBeVisible();
       const ring = page.getByRole('button', { name: /Parent corner/i });
       const panel = page.getByRole('dialog', { name: 'Parent corner' });
@@ -201,7 +226,11 @@ for (const viewport of viewports) {
       await expect(panel).toBeVisible();
       await expect(page.getByText('Waiting for Amma').first()).toBeVisible();
       await expect(page.getByText('audio/crow-intro.m4a')).toBeVisible();
-      expect(await page.locator('#parent').innerText()).not.toMatch(/[\u0C80-\u0CFF]/);
+      await expect(page.locator('.clip')).toHaveCount(36);
+      await expect(page.locator('#parent [lang="kn"]')).toHaveCount(36);
+      await expect(page.getByText('A crow was very thirsty.')).toBeVisible();
+      expect(await page.locator('#parent').innerText()).toMatch(/[\u0C80-\u0CFF]/);
+      expect(await page.locator('#stage').innerText()).not.toMatch(/[\u0C80-\u0CFF]/);
       if (viewport.width === 390) {
         await page.screenshot({ path: '/opt/cursor/artifacts/parent-390.png' });
       }

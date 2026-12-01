@@ -307,6 +307,10 @@ input[type="text"] {
   border-bottom: 2px solid var(--line);
 }
 
+.clip p[lang="kn"] {
+  line-height: 1.55;
+}
+
 .is-recorded { color: var(--deep); font-weight: 700; }
 .is-waiting { color: var(--wait); font-weight: 700; }
 

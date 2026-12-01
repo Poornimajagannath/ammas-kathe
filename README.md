@@ -1,6 +1,6 @@
 # Amma's Kathe
 
-A quiet picture-book story for Samaya. The phone fills with one painting at a time. She taps the picture to begin, drops three pebbles into the pot, watches the crow drink, and ends at a glass of water she can try for real.
+A quiet picture book for Samaya. Twelve stories take turns, one each week. The phone fills with one painting at a time. She taps the picture to begin, touches three things in the scene, watches the ending, and lands on something she can try in the kitchen or the garden.
 
 No accounts, no server, and no analytics. Words typed in the parent corner stay in this phone's `localStorage`.
 
@@ -20,14 +20,8 @@ npm test
 
 ## For Amma
 
-The paintings are `img/crow-intro.webp`, `img/crow-drinking.webp`, and `img/crow-experiment.webp`.
+Press and hold the ring in the top corner. A quick tap does nothing. The parent corner lists all 36 recordings, three for each story, with the line to say in Kannada and then in English. Until a file is in the audio folder, the story uses soft sounds. Keep the file names shown there.
 
-Until you record, the story uses soft sounds. Put your voice in these files and keep the names:
+`contact-sheet.html` lays the 36 paintings out in weekly order so you can check that they belong to one book. It is not part of Samaya's story.
 
-- `audio/crow-intro.m4a`
-- `audio/crow-ending.m4a`
-- `audio/crow-experiment.m4a`
-
-The ring in the top corner opens the parent corner. Press and hold it. A quick tap does nothing. From there you can see which recordings are ready, and keep a list of words she said (`ammas-kathe.words` on this phone).
-
-Stories in `data/stories.json` take turns one per week. Weeks start on Sunday in America/Los_Angeles. Add `?on=YYYY-MM-DD` to preview a date.
+Stories in `data/stories.json` take turns one per week. Weeks start on Sunday in America/Los_Angeles. Add `?on=YYYY-MM-DD` to preview a date. Words she said stay on this phone (`ammas-kathe.words`).
