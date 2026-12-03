@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Open [http://127.0.0.1:4731](http://127.0.0.1:4731). The page is plain HTML, CSS, and JavaScript, so it can be published as a static site with no build step.
+Open [http://127.0.0.1:4731](http://127.0.0.1:4731). The page is plain HTML, CSS, and JavaScript. `npm run build` writes a static site to `dist/` with the GitHub Pages base `/ammas-kathe/`. After the Pages workflow is on `main`, the book is at [https://poornimajagannath.github.io/ammas-kathe/](https://poornimajagannath.github.io/ammas-kathe/).
 
 ```bash
 npx playwright install chromium
